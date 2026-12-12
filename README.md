@@ -1,0 +1,2 @@
+# BufferKomaOchi.auf2
+バッファのコマ落ちをかけるAviUtl2フィルタプラグイン
